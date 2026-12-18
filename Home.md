@@ -1,1 +1,3 @@
-Welcome to the Technify wiki!
+# Documentation & Wiki Guide
+
+Welcome to the project documentation.
